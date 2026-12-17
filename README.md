@@ -10,7 +10,7 @@ python3 -m http.server 8080
 
 Then open http://localhost:8080. Study progress ("known" cards) is saved per-browser in `localStorage`.
 
-Content lives in `data.js`. It's generated from `trivia-2026-11-10-juanita-cantina.csv` — a curated,
+Content lives in `data.js`. It's generated from `trivia-2026-12-22-juanita-cantina.csv` — a curated,
 120-question set (30 per round, across the 4 non-visual rounds) covering that week's real categories,
 with every fact and every included music link individually vetted.
 
